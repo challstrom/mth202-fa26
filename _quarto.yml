@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website: 
-  title: "Calculus II <br>MTH202 :: Fall 2026"
+  title: "Calculus II <br>MTH202 :: Fall 2026<br>University of Portland"
 
   page-navigation: true
 

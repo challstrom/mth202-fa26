@@ -19,11 +19,11 @@ format:
 
 Grades, as they are traditionally thought of, are inherently imprecise and don't represent a full picture of your growth and learning over the course of a semester. Worse than that, research shows that grades undermine the learning process in several key ways:
 
--   Grades tend to diminish interest in what you're learning.
+- Grades tend to diminish interest in what you're learning.
 
--   Grades create a preference for the easiest task so that students tend to do what they need to get a certain grade, but no more.
+- Grades create a preference for the easiest task so that students tend to do what they need to get a certain grade, but no more.
 
--   Grades tend to reduce the quality of student thinking. The moment we ask \`\`**how** am I doing?'' we lose track of **what** we're doing.
+- Grades tend to reduce the quality of student thinking. The moment we ask \`\`**how** am I doing?'' we lose track of **what** we're doing.
 
 Although I am required to submit a grade for each student at the end of the semester, my goal is to de-emphasize the role of grades in this course so that as much as possible our focus is on learning.
 
@@ -37,19 +37,19 @@ Throughout the semester, I will periodically ask you to reflect on your learning
 
 **A** This grade indicates superior work that demonstrates a deep understanding of the material **and** an ability to apply the material to unfamiliar situations. To earn an A, you should:
 
--   Demonstrate proficiency (P) on all, or almost all, of the content learning targets.
--   Completing all AEP, demonstrating proficiency in both mathematics as well as effective communication.
--   Demonstrate evidence of engagement throughout the semester.
+- Demonstrate proficiency (P) on all, or almost all, of the content learning targets.
+- Completing all AEP, demonstrating proficiency in both mathematics as well as effective communication.
+- Demonstrate evidence of engagement throughout the semester.
 
 **B** This grade indicates good work that meets all requirements and is eminently satisfactory. You have demonstrated an ability to use and extend knowledge of the material in many contexts. To earn a B, you should:
 
--   Demonstrate proficiency (P) on most of the content learning targets.
--   Complete most of the assigned AEP, demonstrating proficiency in both mathematical content as well as effective communication
+- Demonstrate proficiency (P) on most of the content learning targets.
+- Complete most of the assigned AEP, demonstrating proficiency in both mathematical content as well as effective communication
 
 **C** This grade indicates competent work that demonstrates an acceptable level of knowledge relevant to the course and which should allow you to continue learning in this field of study. To earn a C, you should:
 
--   Demonstrate proficiency (P) at least half of the content learning targets.
--   Complete some of the assigned AEP, demonstrating proficiency in both mathematical content as well as effective communication
+- Demonstrate proficiency (P) at least half of the content learning targets.
+- Complete some of the assigned AEP, demonstrating proficiency in both mathematical content as well as effective communication
 
 **D/F** A grade of D represents meaningful but unsuccessful attempt at earning a C or above; your understanding of the content is minimal and you would likely struggle to continue study in this field. An F represents a lack of engagement, effort, or understanding such that there is no evidence of meaningful progress.
 
@@ -59,22 +59,24 @@ Although your course grade will primarily be based on your **understanding** of 
 
 Here are some ways that you can engage with the class:
 
--   Attend class regularly
--   Complete preview activities or written homework before class so you're prepared to engage with that day's material.
--   Contribute to in-class group work
--   Complete weekly engagement reports
--   Come to drop-in hours to ask questions
--   Complete AEP on time -- and asking for help when needed
+- Attend class regularly
+- Complete preview activities or written homework before class so you're prepared to engage with that day's material.
+- Contribute to in-class group work
+- Complete weekly engagement reports
+- Come to drop-in hours to ask questions
+- Complete AEP on time -- and asking for help when needed
 
 ### Partial Grades
 
 A grade modifier may be added to your base grade as follows.
 
-plus (+)   
-: this modifier can be added to your grade if you have met the standards stated above **and** you have engaged in the course in particularly significant ways.
+plus (+)
 
-minus (-)  
-: this modifier may be added to the base grade if you have met the standards for a particular grade, but lack of engagement has prevented you from doing more in the course. Alternatively, this modifier could indicate that you have met **almost** all of the standards for a lower grade **and** you have engaged in the course in a meaningful way.
+:   this modifier can be added to your grade if you have met the standards stated above **and** you have engaged in the course in particularly significant ways.
+
+minus (-)
+
+:   this modifier may be added to the base grade if you have met the standards for a particular grade, but lack of engagement has prevented you from doing more in the course. Alternatively, this modifier could indicate that you have met **almost** all of the standards for a lower grade **and** you have engaged in the course in a meaningful way.
 
 ## Collaborative Grading {.unnumbered}
 

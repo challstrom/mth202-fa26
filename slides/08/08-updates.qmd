@@ -1,0 +1,21 @@
+---
+title: "Calculus II"
+subtitle: "MTH202, Fall 2026"
+
+auto-stretch: false
+title-slide-attributes:
+  data-background-size: contain
+  data-background-opacity: "0.3"
+format: revealjs
+editor: 
+  markdown: 
+    wrap: 72
+---
+
+## Mid-semester updates
+
+- mid-semester grades are posted
+- This week:  Chapter 7 -- Section 7.1 only!
+- Rest of semester: Chapter 8
+- Homework #5 due Friday
+  - Homework Report **due in-class**
