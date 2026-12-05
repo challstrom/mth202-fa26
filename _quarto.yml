@@ -54,6 +54,11 @@ website:
               - href: slides/02/02-Friday.html
                 text: "Reassessments"
                 target: _blank
+      - section: "Activities"
+        contents:
+          - href: activities/zines.pdf
+            text: "Zine Assignment"
+            target: _blank
           
 format:
   html:
